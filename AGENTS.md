@@ -78,7 +78,10 @@ Example:
 ## Assets
 
 - Prefer page-bundled assets for page-specific diagrams, screenshots, and attachments.
-- Use `_`-prefixed support folders for page-local assets or tooling, such as `_diagrams/` and `_tools/`.
+- Use `_`-prefixed support folders for page-local assets or tooling:
+  - `_assest/` for screenshots and other page-local images.
+  - `_diagrams/` for generated diagrams (e.g., Mermaid/Monogrammer output).
+  - `_tools/` for generator scripts and manifests.
 - Treat folders without publishable content files as support folders, not subpages.
 - Keep shared global assets such as favicon, fonts, and site-wide images under `static/`.
 - For page-bundled images, use page-relative paths in Markdown.
@@ -88,7 +91,7 @@ Example:
 Example:
 
 ```md
-![Diagram](_diagrams/example-diagram.png)
+![Diagram](_assest/example-diagram.png)
 ```
 
 ## Diagram Rules
@@ -102,7 +105,7 @@ Example:
 
 - Store original AWS Console screenshots in `raw/` as PNG files.
 - Treat `raw/` as immutable source material, not publishable site assets.
-- Derive focused publishable images from `raw/` and place them in the related page bundle, typically under `_diagrams/`.
+- Derive focused publishable images from `raw/` and place them in the related page bundle, typically under `_assest/`.
 - Keep PNG for capture and intermediate editing.
 - Prefer WebP for cropped screenshots served on the website.
 - Use stable, descriptive, lowercase, hyphenated filenames based on what the crop proves, not only the step number.
@@ -136,7 +139,7 @@ Important content goes here.
 2. Create the matching Vietnamese page in the same folder.
 3. Add consistent front matter to both files.
 4. Set `weight` and `pre` if sidebar ordering matters.
-5. Add page-specific assets under `_diagrams/` or another `_`-prefixed support folder if needed.
+5. Add page-specific assets under `_assest/` or another `_`-prefixed support folder if needed.
 6. Run Hugo locally and verify both languages.
 
 ## Hugo Commands
