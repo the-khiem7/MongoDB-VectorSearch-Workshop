@@ -12,20 +12,20 @@ home = ["HTML", "RSS", "JSON"]
 [params]
 themeVariant = "workshop"
 editURL = ""
-description = "Bilingual Hugo documentation template with GitHub Pages deployment and authoring tooling."
-author = "thienlh@thienlu.com"
+description = "Hands-on MongoDB Atlas Vector Search workshop in English and Vietnamese."
+author = "MongoDB Vector Search Workshop"
 showVisitedLinks = true
 disableBreadcrumb = false
 disableNextPrev = false
 
 [Languages]
 [Languages.en]
-title = "Hugo Documentation Template"
+title = "MongoDB Vector Search Workshop"
 weight = 1
 label = "English"
 
 [Languages.vi]
-title = "Mẫu Tài Liệu Hugo"
+title = "Workshop Tìm Kiếm Vector MongoDB"
 weight = 2
 label = "Tiếng Việt"
 

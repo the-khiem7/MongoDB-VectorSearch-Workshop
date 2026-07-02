@@ -124,6 +124,7 @@ This repository currently includes or supports these shortcodes:
 - `tabs`
 - `tab`
 - `ghcontributors`
+- `jsonfile` — include a JSON file from `data/` as a fenced code block
 
 Example:
 
@@ -131,6 +132,10 @@ Example:
 {{% notice info %}}
 Important content goes here.
 {{% /notice %}}
+```
+
+```md
+{{< jsonfile path="data/vector-index.json" >}}
 ```
 
 ## Page Creation Checklist

@@ -1,26 +1,25 @@
 ---
-title: "Mẫu Tài Liệu Hugo"
-date: 2026-04-29
+title: "Workshop Tìm Kiếm Vector MongoDB"
+date: 2026-07-02
 weight: 1
 chapter: false
 ---
 
-# Mẫu Tài Liệu Hugo
+Chào mừng bạn đến với workshop thực hành về xây dựng tìm kiếm ngữ nghĩa (semantic search) với **MongoDB Atlas Vector Search**. Bạn sẽ đi từ một tài khoản MongoDB Atlas mới hoàn toàn đến việc chạy các pipeline tổng hợp `$vectorSearch` để tìm kiếm theo ý nghĩa — không chỉ theo từ khóa — trong dữ liệu của mình.
 
-Sử dụng template này để khởi tạo một website tài liệu Hugo song ngữ, có triển khai GitHub Pages, quy ước tài nguyên theo page bundle, và devcontainer sẵn sàng cho quy trình biên soạn.
+## Nội dung học tập
 
-## Template Này Cung Cấp
+- Vector embedding là gì và tại sao chúng là nền tảng của tìm kiếm ngữ nghĩa hiện đại.
+- Cách tạo cluster MongoDB Atlas miễn phí và tải dữ liệu mẫu.
+- Cách cấu hình Vector Search Index trên một trường embedding.
+- Cách viết, chạy và tinh chỉnh các pipeline tổng hợp `$vectorSearch`.
+- Cách kết hợp vector search với bộ lọc, projection và điểm liên quan.
+- Cách dọn dẹp tài nguyên khi hoàn thành.
 
-- Cấu trúc nội dung tiếng Anh và tiếng Việt
-- Triển khai bằng GitHub Pages Actions
-- Quy ước tài nguyên theo page bundle
-- Lớp tương thích cho nội dung cũ dùng `/images/...`
-- Devcontainer cho Hugo, sơ đồ, ảnh chụp màn hình, OCR, và tối ưu ảnh
+## Các phần của workshop
 
-## Các Mục Ví Dụ
+{{% children /%}}
 
-{{% children description="true" /%}}
+## Trước khi bắt đầu
 
-## Định Hướng Biên Soạn
-
-Trang mới nên dùng page bundle và đường dẫn Markdown tương đối cho tài nguyên riêng của trang. Tài nguyên static dùng chung vẫn có thể được dùng khi phù hợp, nhưng nội dung mới nên tránh đường dẫn root-relative dạng `/images/...`.
+Bạn chỉ cần một trình duyệt web và tài khoản MongoDB Atlas. Tất cả bài thực hành đều sử dụng giao diện web Atlas và các đoạn mã sao chép; không cần cài đặt cơ sở dữ liệu trên máy local.

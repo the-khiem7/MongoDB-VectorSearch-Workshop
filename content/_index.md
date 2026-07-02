@@ -1,26 +1,25 @@
 ---
-title: "Hugo Documentation Template"
-date: 2026-04-29
+title: "MongoDB Vector Search Workshop"
+date: 2026-07-02
 weight: 1
 chapter: false
 ---
 
-# Hugo Documentation Template
+Welcome to this hands-on workshop on building semantic search with **MongoDB Atlas Vector Search**. You will move from a fresh MongoDB Atlas account all the way to running `$vectorSearch` aggregation pipelines that find meaning — not just keywords — inside your data.
 
-Use this template to start a bilingual Hugo documentation site with GitHub Pages deployment, page-bundled assets, and a ready-to-use authoring devcontainer.
+## What You Will Learn
 
-## What This Template Provides
+- What vector embeddings are and why they power modern semantic search.
+- How to create a free MongoDB Atlas cluster and load sample data.
+- How to configure a Vector Search index on an embedded field.
+- How to write, run, and tune `$vectorSearch` aggregation pipelines.
+- How to combine vector search with filters, projections, and relevance scoring.
+- How to clean up resources when you are done.
 
-- Bilingual English and Vietnamese content structure
-- GitHub Pages Actions deployment
-- Page-bundled asset conventions
-- Legacy `/images/...` compatibility for older content
-- Devcontainer tooling for Hugo, diagrams, screenshots, OCR, and image optimization
+## Workshop Sections
 
-## Example Sections
+{{% children /%}}
 
-{{% children description="true" /%}}
+## Before You Start
 
-## Authoring Direction
-
-New pages should use page bundles and relative Markdown paths for page-specific media. Shared static assets may still be used when appropriate, but new content should avoid root-relative `/images/...` paths.
+You only need a web browser and a MongoDB Atlas account. All exercises use the Atlas web UI and copy-paste code snippets; no local database installation is required.
