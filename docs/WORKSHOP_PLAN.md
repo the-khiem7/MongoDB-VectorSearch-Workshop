@@ -14,8 +14,7 @@ Before writing content, update the site metadata to reflect the new workshop ide
 |------|--------|
 | `config/_default/hugo.toml` | `title` → "MongoDB Vector Search Workshop" (en) / "Workshop Tìm Kiếm Vector MongoDB" (vi); update `description` and `author` if needed. |
 | `content/_index.md` / `content/_index.vi.md` | Replace template welcome text with workshop overview, learning objectives, and a `children` shortcode listing sections. |
-| `content/01-getting-started/` | Repurpose or replace with workshop-specific getting-started content. |
-| `content/02-authoring-assets/` | Remove or archive; it is template demo content, not part of the final workshop. |
+| Demo sections | `content/01-getting-started/` and `content/02-authoring-assets/` are removed; the workshop starts at `content/01-introduction/`. |
 
 ## 3. Proposed Content Architecture
 
@@ -232,7 +231,7 @@ Example query pipeline:
 | 5 | Translate/adapt into Vietnamese. | All `*.vi.md` files complete with proper diacritics. |
 | 6 | Run `hugo server -D`, verify sidebar order, image rendering, and bilingual navigation. | Working local site. |
 | 7 | Run `hugo` production build and fix any warnings. | Clean build. |
-| 8 | Remove/archive demo sections `01-getting-started` and `02-authoring-assets` once their content is replaced. | No stale demo pages in final output. |
+| 8 | ~~Remove/archive demo sections `01-getting-started` and `02-authoring-assets` once their content is replaced.~~ | ~~No stale demo pages in final output.~~ Completed: demo sections removed. |
 
 ## 8. Quality Checklist
 
