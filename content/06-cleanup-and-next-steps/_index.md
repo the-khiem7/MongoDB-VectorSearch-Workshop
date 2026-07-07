@@ -1,9 +1,9 @@
 ---
 title: "Cleanup and Next Steps"
 date: 2026-07-02
-weight: 5
+weight: 6
 chapter: false
-pre: " <b> 5. </b> "
+pre: " <b> 6. </b> "
 ---
 
 When you are finished experimenting, clean up your Atlas resources to avoid unexpected charges.
@@ -43,6 +43,8 @@ You have learned how to:
 - Load and inspect sample vector data.
 - Create a Vector Search index.
 - Run `$vectorSearch` queries with filtering and scoring.
+- Build recommendation pipelines with business logic and custom scoring.
+- Understand hybrid recommendation strategies.
 - Clean up Atlas resources responsibly.
 
 Keep experimenting with your own datasets and embedding models to build semantic search into your applications.

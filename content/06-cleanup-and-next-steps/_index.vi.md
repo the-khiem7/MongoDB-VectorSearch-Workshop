@@ -1,9 +1,9 @@
 ---
 title: "Dọn dẹp và bước tiếp theo"
 date: 2026-07-02
-weight: 5
+weight: 6
 chapter: false
-pre: " <b> 5. </b> "
+pre: " <b> 6. </b> "
 ---
 
 Khi đã thử nghiệm xong, hãy dọn dẹp tài nguyên Atlas để tránh phí phát sinh ngoài ý muốn.
@@ -43,6 +43,8 @@ Bạn đã học cách:
 - Tải và kiểm tra dữ liệu vector mẫu.
 - Tạo Vector Search index.
 - Chạy truy vấn `$vectorSearch` với bộ lọc và tính điểm.
+- Xây dựng pipeline gợi ý với logic nghiệp vụ và tính điểm tùy chỉnh.
+- Hiểu chiến lược gợi ý kết hợp (hybrid).
 - Dọn dẹp tài nguyên Atlas một cách có trách nhiệm.
 
 Hãy tiếp tục thử nghiệm với dữ liệu và mô hình embedding của riêng bạn để đưa tìm kiếm ngữ nghĩa vào ứng dụng.

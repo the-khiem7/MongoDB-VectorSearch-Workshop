@@ -1,9 +1,9 @@
 ---
 title: "Hybrid Recommendation: Vector Search + Collaborative Filtering"
 date: 2026-07-06
-weight: 4
+weight: 2
 chapter: false
-pre: " <b> 4.4. </b> "
+pre: " <b> 5.2. </b> "
 ---
 
 Vector search is a **content-based** approach: it recommends items similar to a query by their intrinsic characteristics (plot, description, features). Another major family of recommendation is **collaborative filtering**, which relies on the behavior of many users to surface items that similar users have liked. Combining both — **hybrid recommendation** — delivers broader coverage and higher accuracy than either approach alone.
@@ -27,14 +27,10 @@ A hybrid system inherits the strengths of both approaches while mitigating their
 
 The vector search index on `embedded_movies` handles the content-based branch. Collaborative filtering can be implemented within the same aggregation pipeline by joining user interaction collections via `$lookup` and `$group`, then combining the scores.
 
-{{< mermaid >}}
-graph TD
-    subgraph Aggregation_Pipeline["Aggregation Pipeline"]
-        A["$vectorSearch<br/>(Content-Based / Vector Search)"]
-        B["$addFields<br/>(score merge)"]
-        C["$sort + $limit"]
-        A --> B --> C
-    end
+{{<mermaid align="center">}}
+graph TD;
+    A("$vectorSearch - Content-Based") --> B("$addFields - score merge")
+    B --> C("$sort + $limit")
 {{< /mermaid >}}
 
 ## When to Use Each Approach

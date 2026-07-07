@@ -1,9 +1,9 @@
 ---
 title: "Building a Recommendation Pipeline"
 date: 2026-07-06
-weight: 3
+weight: 1
 chapter: false
-pre: " <b> 4.3. </b> "
+pre: " <b> 5.1. </b> "
 ---
 
 The `$vectorSearch` stage returns documents that are semantically similar to a query vector. In a real recommendation system, however, you almost always need more than raw similarity — you need business rules, metadata filters, and custom ranking logic. The aggregation pipeline is exactly the right tool for this.

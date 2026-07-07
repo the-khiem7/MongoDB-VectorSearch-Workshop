@@ -8,6 +8,6 @@ pre: " <b> 4. </b> "
 
 ## In this section
 
-This section introduces the `$vectorSearch` aggregation stage and shows you how to run semantic search queries against the index you just created.
+This section introduces the `$vectorSearch` aggregation stage and shows you how to run semantic search queries against the index you just created, including filtering and scoring techniques.
 
 {{% children /%}}

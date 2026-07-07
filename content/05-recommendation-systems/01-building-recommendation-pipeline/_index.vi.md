@@ -1,9 +1,9 @@
 ---
 title: "Xây dựng Pipeline Gợi ý"
 date: 2026-07-06
-weight: 3
+weight: 1
 chapter: false
-pre: " <b> 4.3. </b> "
+pre: " <b> 5.1. </b> "
 ---
 
 Stage `$vectorSearch` trả về các tài liệu có nội dung tương đồng với vector truy vấn. Tuy nhiên, trong một hệ thống gợi ý thực tế, bạn hầu như luôn cần nhiều hơn sự tương đồng đơn thuần — bạn cần các quy tắc nghiệp vụ, bộ lọc metadata và logic xếp hạng tùy chỉnh. Aggregation pipeline chính là công cụ phù hợp.
