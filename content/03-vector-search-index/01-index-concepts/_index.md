@@ -29,6 +29,32 @@ A vector field definition has four key properties:
 - **euclidean** — measures straight-line distance. Use this when absolute positions matter.
 - **dotProduct** — measures the dot product. Use this when vectors are normalized and you want a fast alternative to cosine.
 
+## Vector Compression
+
+High-dimensional vectors consume significant storage and memory. MongoDB Atlas uses **scalar quantization** to compress vectors by default, reducing storage while preserving search accuracy.
+
+### How Scalar Quantization Works
+
+Scalar quantization maps each floating-point value in a vector to a smaller numeric range (typically from 32-bit float to 8-bit or 4-bit integer). This reduces the vector size by approximately **4×** while retaining 95–98% of the original search accuracy.
+
+### Compression vs Accuracy Trade-off
+
+| Compression | Storage Saved | Accuracy |
+|-------------|---------------|----------|
+| Minimal | Low | Near-perfect |
+| ~4× (default) | High | 95–98% |
+| Aggressive | Very high | Degraded |
+
+MongoDB's default quantization strikes a practical balance: significant storage savings with minimal impact on result quality.
+
+### Configuration
+
+When you define a Vector Search index, you can optionally specify the compression type in the index definition. If omitted, Atlas applies scalar quantization automatically.
+
+{{% notice info %}}
+The default scalar quantization in MongoDB Atlas applies automatically. You only need to override it when you have specific accuracy or performance requirements.
+{{% /notice %}}
+
 ## Atlas Search vs Vector Search
 
 | Feature | Atlas Search | Vector Search |
