@@ -28,9 +28,13 @@ A hybrid system inherits the strengths of both approaches while mitigating their
 The vector search index on `embedded_movies` handles the content-based branch. Collaborative filtering can be implemented within the same aggregation pipeline by joining user interaction collections via `$lookup` and `$group`, then combining the scores.
 
 {{<mermaid align="center">}}
-graph TD;
-    A("$vectorSearch - Content-Based") --> B("$addFields - score merge")
-    B --> C("$sort + $limit")
+graph TD
+    subgraph Aggregation_Pipeline["Aggregation Pipeline"]
+        A["$vectorSearch<br/>(Content-Based / Vector Search)"]
+        B["$addFields<br/>(score merge)"]
+        C["$sort + $limit"]
+        A --> B --> C
+    end
 {{< /mermaid >}}
 
 ## When to Use Each Approach

@@ -28,9 +28,13 @@ Hệ thống kết hợp thừa hưởng điểm mạnh của cả hai phương 
 Vector search index trên `embedded_movies` xử lý nhánh content-based. Collaborative filtering có thể được triển khai trong cùng pipeline aggregation bằng cách kết nối collection tương tác người dùng qua `$lookup` và `$group`, sau đó kết hợp điểm số.
 
 {{<mermaid align="center">}}
-graph TD;
-    A("$vectorSearch - Content-Based") --> B("$addFields - gộp điểm")
-    B --> C("$sort + $limit")
+graph TD
+    subgraph Aggregation_Pipeline["Aggregation Pipeline"]
+        A["$vectorSearch<br/>(Content-Based / Vector Search)"]
+        B["$addFields<br/>(gộp điểm)"]
+        C["$sort + $limit"]
+        A --> B --> C
+    end
 {{< /mermaid >}}
 
 ## Khi nào dùng phương pháp nào
